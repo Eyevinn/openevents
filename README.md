@@ -1,6 +1,6 @@
 # OpenEvents
 
-An open-source event management and ticketing platform built for [Streaming Tech Sweden 2026](https://www.streamingtech.se/). Built with Next.js, TypeScript, and deployed on [Eyevinn Open Source Cloud (OSC)](https://www.osaas.io/).
+An open-source event management and ticketing platform built for [Streaming Tech Sweden 2026](https://www.streamingtech.se/). Built with Next.js, TypeScript, and deployed on [Eyevinn Open Source Cloud (OSC)](https://www.liivo.ai/).
 
 **Live site:** [events.apps.osaas.io](https://events.apps.osaas.io)
 
@@ -227,7 +227,7 @@ npm run lint
 
 ## Deployment
 
-This project is deployed on [Eyevinn Open Source Cloud (OSC)](https://www.osaas.io/) at [events.apps.osaas.io](https://events.apps.osaas.io).
+This project is deployed on [Eyevinn Open Source Cloud (OSC)](https://www.liivo.ai/) at [events.apps.osaas.io](https://events.apps.osaas.io).
 
 ### Option 1: Contribute to the Existing Deployment
 
