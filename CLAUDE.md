@@ -2,8 +2,8 @@ Never restart a service on OSC by MCP. Ask the user to restart it manually.
 
 ## Database Environments
 
-- **Dev database (local development):** `postgresql://openevents:OpenEventsDev2026!@172.232.137.101:10533/openevents` (OSC instance: `sttveventsdev`)
-- **Prod database:** `postgresql://openevents:OpenEvents2026!@172.232.131.169:10596/openevents` (OSC instance: `sttveventsdb2`)
+- **Dev database (local development):** `postgresql://openevents:<password>@<host>:<port>/openevents` (OSC instance: `sttveventsdev`; host, port and password are in the local `.env`, never in this repository)
+- **Prod database:** `postgresql://openevents:<password>@<host>:<port>/openevents` (OSC instance: `sttveventsdb2`; host, port and password are in the OSC parameter store, never in this repository)
 
 The local `.env` should always point to the **dev** database. Never run `prisma migrate dev` against production.
 
@@ -12,7 +12,7 @@ The local `.env` should always point to the **dev** database. Never run `prisma 
 1. Develop and run `prisma migrate dev` locally — this targets the dev database
 2. When deploying to production, migrations must be applied separately with:
    ```
-   DATABASE_URL="postgresql://openevents:OpenEvents2026!@172.232.131.169:10596/openevents" npx prisma migrate deploy
+   DATABASE_URL="<prod connection string from the parameter store>" npx prisma migrate deploy
    ```
 3. `migrate deploy` only applies pending migrations — it will not create new ones or modify the schema
 4. Always apply production migrations **after** the updated app code is deployed, to avoid schema/code mismatches
